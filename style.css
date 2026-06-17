@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    min-height: 100vh;
+}
+
+.container {
+    width: 420px;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    backdrop-filter: blur(10px);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+h2 {
+    margin: 15px 0 10px;
+    font-size: 18px;
+}
+
+/* Input */
+.input-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    transition: 0.2s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 5px rgba(102,126,234,0.5);
+}
+
+button {
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Add button */
+#addBtn {
+    background: #667eea;
+    color: white;
+}
+
+#addBtn:hover {
+    background: #5a6ee0;
+    transform: scale(1.05);
+}
+
+/* Task list */
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Card */
+.card {
+    background: #f9f9f9;
+    padding: 12px;
+    border-radius: 12px;
+    transition: all 0.25s ease;
+    border-left: 5px solid #667eea;
+}
+
+.card:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Task text */
+.task-text {
+    font-size: 14px;
+}
+
+/* Buttons */
+.actions {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.actions button {
+    flex: 1;
+    padding: 6px;
+    font-size: 12px;
+}
+
+/* Individual button styles */
+.edit-btn {
+    background: #2196F3;
+    color: white;
+}
+
+.complete-btn {
+    background: #4CAF50;
+    color: white;
+}
+
+.delete-btn {
+    background: #f44336;
+    color: white;
+}
+
+/* Button hover effects */
+.edit-btn:hover {
+    background: #1e88e5;
+    transform: scale(1.05);
+}
+
+.complete-btn:hover {
+    background: #43a047;
+    transform: scale(1.05);
+}
+
+.delete-btn:hover {
+    background: #e53935;
+    transform: scale(1.05);
+}
+
+/* Done tasks */
+#done .card {
+    border-left: 5px solid #4CAF50;
+    background: #e8f5e9;
+}
+
+#done .task-text {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* Small animation on add */
+.card {
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* 🌙 Dark Mode */
+
+body.dark {
+    background: linear-gradient(135deg, #1e1e1e, #121212);
+}
+
+body.dark .container {
+    background: rgba(30, 30, 30, 0.95);
+    color: white;
+}
+
+body.dark input {
+    background: #333;
+    color: white;
+    border: 1px solid #555;
+}
+
+body.dark .card {
+    background: #2a2a2a;
+    border-left: 5px solid #888;
+}
+
+body.dark #done .card {
+    background: #1b3a1b;
+}
+
+body.dark button {
+    opacity: 0.9;
+}
+
+/* Toggle button style */
+#themeToggle {
+    margin-left: 10px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background: #333;
+    color: white;
+}
