@@ -3,7 +3,7 @@ const addBtn = document.getElementById("addBtn");
 const todo = document.getElementById("todo");
 const done = document.getElementById("done");
 
-// Add Task
+
 addBtn.addEventListener("click", () => {
     const value = input.value.trim();
     if (!value) return;
@@ -24,17 +24,16 @@ addBtn.addEventListener("click", () => {
     input.value = "";
 });
 
-// All actions
 document.addEventListener("click", (e) => {
     const card = e.target.closest(".card");
     if (!card) return;
 
-    // Delete
+  
     if (e.target.classList.contains("delete-btn")) {
         card.remove();
     }
 
-    // Edit
+    
     if (e.target.classList.contains("edit-btn")) {
         const text = card.querySelector(".task-text");
 
@@ -50,7 +49,7 @@ document.addEventListener("click", (e) => {
         }
     }
 
-    // Complete
+   
     if (e.target.classList.contains("complete-btn")) {
         done.appendChild(card);
         e.target.remove();
@@ -59,12 +58,12 @@ document.addEventListener("click", (e) => {
 
 const themeToggle = document.getElementById("themeToggle");
 
-// Load saved theme
+
 if (localStorage.getItem("theme") === "dark") {
     document.body.classList.add("dark");
 }
 
-// Toggle theme
+
 themeToggle.addEventListener("click", () => {
     document.body.classList.toggle("dark");
 
